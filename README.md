@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3DDC84&height=170&section=header&text=Muhammad%20Islam&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Senior%20Android%20Engineer%20%C2%B7%20Jetpack%20Compose%20%C2%B7%20KMP&descSize=18&descAlignY=58" width="100%" alt="Muhammad Islam, Senior Android Engineer" />
+
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=3000&pause=600&color=3DDC84&left=true&vCenter=true&width=900&height=60&lines=%24+whoami+%E2%86%92+Muhammad+Islam;%24+Senior+Android+Engineer;%24+Jetpack+Compose+%7C+KMP+%7C+CMP;%24+Fast+on+a+%24100+phone%2C+not+just+a+flagship." alt="Typing SVG" />
 </p>
@@ -13,12 +15,50 @@ open-source libraries with **Kotlin** and **Jetpack Compose**.
 ●  Right now I'm going deeper into Kotlin Multiplatform and Compose Multiplatform.
 ```
 
+## 📈 By the numbers:
+```
+▸  2 open-source Android libraries, published on JitPack
+▸  64 bottom bar styles, from 3 swappable parts: shape × material × indicator
+▸  587 → 71 composables run per tab switch, measured on a low-end Android 8.1 phone
+▸  15 AdMob policy, mediation and performance checks, each with "how to fix"
+```
+
 >## 🚀 Open source: _**libraries I built**_
 
-| | |
-|---|---|
-| 🧭 **[MorphBar](https://github.com/islam-engineer/MorphBar)** [![Stars](https://img.shields.io/github/stars/islam-engineer/MorphBar?style=flat&logo=github&color=3DDC84)](https://github.com/islam-engineer/MorphBar/stargazers) [![JitPack](https://jitpack.io/v/islam-engineer/MorphBar.svg)](https://jitpack.io/#islam-engineer/MorphBar) | Animated bottom navigation bar for Jetpack Compose. **64 styles** (glass, neon, neumorphic, notches, islands, radial menu), built from three parts: shape × material × indicator. Animations run in the draw phase: on a low-end phone a tab switch recomposes the bar in **1 frame** ([benchmark](https://github.com/islam-engineer/MorphBar/blob/main/docs/performance.md)). |
-| 🛡️ **[AdPolicyGuard](https://github.com/islam-engineer/AdPolicyGuard)** [![Stars](https://img.shields.io/github/stars/islam-engineer/AdPolicyGuard?style=flat&logo=github&color=3DDC84)](https://github.com/islam-engineer/AdPolicyGuard/stargazers) [![JitPack](https://jitpack.io/v/islam-engineer/AdPolicyGuard.svg)](https://jitpack.io/#islam-engineer/AdPolicyGuard) | Debug-only library that catches **risky AdMob placements**, ad request and **mediation** problems, and **ANRs** while you test. Annotated screenshots, "how to fix" for every rule, and an on/off switch from Remote Config. Works with Views, Compose and the GMA Next-Gen SDK. |
+<table>
+  <tr>
+    <td width="64%" valign="top">
+      <h3>🧭 <a href="https://github.com/islam-engineer/MorphBar">MorphBar</a></h3>
+      <a href="https://github.com/islam-engineer/MorphBar/stargazers"><img src="https://img.shields.io/github/stars/islam-engineer/MorphBar?style=flat&logo=github&color=3DDC84" alt="Stars" /></a>
+      <a href="https://jitpack.io/#islam-engineer/MorphBar"><img src="https://jitpack.io/v/islam-engineer/MorphBar.svg" alt="JitPack" /></a>
+      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+      <p>Animated bottom navigation bar for Jetpack Compose. <b>64 styles</b>: glass, neon, neumorphic, notches,
+      islands and a radial menu, built from three swappable parts.</p>
+      <p>Animations run in the draw phase, so on a low-end phone a tab switch recomposes the bar in
+      <b>1 frame</b> (<a href="https://github.com/islam-engineer/MorphBar/blob/main/docs/performance.md">benchmark of all 64 styles</a>).</p>
+      <pre lang="kotlin">implementation("com.github.islam-engineer.MorphBar:morphbar-presets:0.2.2")</pre>
+    </td>
+    <td width="36%" align="center">
+      <a href="https://github.com/islam-engineer/MorphBar"><img src="https://raw.githubusercontent.com/islam-engineer/MorphBar/main/docs/images/demo.gif" width="240" alt="MorphBar demo: the bottom bar morphing between styles" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="64%" valign="top">
+      <h3>🛡️ <a href="https://github.com/islam-engineer/AdPolicyGuard">AdPolicyGuard</a></h3>
+      <a href="https://github.com/islam-engineer/AdPolicyGuard/stargazers"><img src="https://img.shields.io/github/stars/islam-engineer/AdPolicyGuard?style=flat&logo=github&color=3DDC84" alt="Stars" /></a>
+      <a href="https://jitpack.io/#islam-engineer/AdPolicyGuard"><img src="https://jitpack.io/v/islam-engineer/AdPolicyGuard.svg" alt="JitPack" /></a>
+      <img src="https://img.shields.io/badge/AdMob-EA4335?logo=googleadmob&logoColor=white" alt="AdMob" />
+      <p>Debug-only library that catches <b>risky AdMob placements</b>, ad request and <b>mediation</b> problems,
+      and <b>ANRs</b> while you test, before Google or your users do.</p>
+      <p>Annotated screenshots, "how to fix" for every rule, and an on/off switch from Remote Config. Works with
+      Views, Compose and the GMA Next-Gen SDK.</p>
+      <pre lang="kotlin">debugImplementation("com.github.islam-engineer.AdPolicyGuard:guard:0.1.0")</pre>
+    </td>
+    <td width="36%" align="center">
+      <a href="https://github.com/islam-engineer/AdPolicyGuard"><img src="https://raw.githubusercontent.com/islam-engineer/AdPolicyGuard/main/docs/images/report.png" width="200" alt="AdPolicyGuard report: an ad too close to a button, with the annotated screenshot and how to fix it" /></a>
+    </td>
+  </tr>
+</table>
 
 ```
 •  No code needed: add the dependency and it works.
@@ -76,7 +116,11 @@ open-source libraries with **Kotlin** and **Jetpack Compose**.
 
 # 📊 GitHub Stats:
 
-![Snake eating my contributions](https://raw.githubusercontent.com/islam-engineer/islam-engineer/output/github-snake-dark.svg)<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/islam-engineer/islam-engineer/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/islam-engineer/islam-engineer/output/github-snake.svg" alt="Snake eating my contributions" />
+</picture>
+
 ![GitHub streak](https://streak-stats.demolab.com/?user=islam-engineer&theme=github-dark-blue&hide_border=false&border_radius=15&card_width=550)<br/>
 <!-- Drawn by .github/workflows/profile-cards.yml into profile-summary-card-output/ once a day. -->
 ![GitHub profile](profile-summary-card-output/github_dark/0-profile-details.svg)
@@ -91,3 +135,5 @@ open-source libraries with **Kotlin** and **Jetpack Compose**.
 ![Profile views](https://komarev.com/ghpvc/?username=islam-engineer&label=PROFILE+VIEWS&color=3DDC84&style=for-the-badge)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:0D1117&height=110&section=footer" width="100%" alt="" />
