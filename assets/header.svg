@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Muhammad Islam, Senior Android Engineer</title>
+  <desc id="d">A phone that shows my three open-source projects in turn: MorphBar, AdPolicyGuard and Android18ReadyCheck</desc>
+  <style>
+    text { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    /* 12 s loop, 4 s per tab: the screen and the bottom bar change together */
+    .s { animation: show 12s ease-in-out infinite; }
+    .s2, .s3 { opacity: 0; }
+    .s2 { animation-delay: -8s; }
+    .s3 { animation-delay: -4s; }
+    .tab { animation: tab 12s cubic-bezier(.4,0,.2,1) infinite; }
+    @keyframes show { 0%, 30% { opacity: 1; } 34%, 96% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes tab {
+      0%, 29% { transform: translateX(0); rx: 20px; }
+      35%, 62% { transform: translateX(60px); rx: 11px; }
+      68%, 95% { transform: translateX(120px); rx: 20px; }
+      100% { transform: translateX(0); rx: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .s, .tab { animation: none; } }
+  </style>
+  <defs><clipPath id="card"><rect width="1000" height="360" rx="16"/></clipPath></defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#073042"/>
+    <circle cx="818" cy="192" r="180" fill="#3DDC84"/>
+    <g transform="translate(818 178) rotate(6)">
+      <rect x="-119" y="-260" width="238" height="420" rx="38" fill="#021B26"/>
+      <rect x="-109" y="-250" width="218" height="400" rx="29" fill="#EAF3EF"/>
+      <g class="s">
+        <text x="-93" y="-112" font-size="17" font-weight="700" fill="#073042">MorphBar</text>
+        <rect x="-93" y="-96" width="186" height="42" rx="21" fill="#073042"/>
+        <circle cx="-66" cy="-75" r="14" fill="#3DDC84"/><circle cx="-66" cy="-75" r="4.500" fill="#FFFFFF"/><circle cx="-22" cy="-75" r="4.500" fill="#FFFFFF"/><circle cx="22" cy="-75" r="4.500" fill="#FFFFFF"/><circle cx="66" cy="-75" r="4.500" fill="#FFFFFF"/>
+        <rect x="-92" y="-43" width="184" height="42" rx="12" fill="#FFFFFF" stroke="#073042" stroke-width="2.500"/>
+        <circle cx="-66" cy="-22" r="4.500" fill="#073042"/><circle cx="22" cy="-22" r="4.500" fill="#073042"/><circle cx="66" cy="-22" r="4.500" fill="#073042"/><rect x="-36" y="-34" width="28" height="24" rx="7" fill="#073042"/><circle cx="-22" cy="-22" r="4.500" fill="#FFFFFF"/>
+        <path d="M-93 34a12 12 0 0 1 12-12h72c9 0 9 20 31 20s22-20 31-20h28a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-162a12 12 0 0 1-12-12z" fill="#0F6B4A"/>
+        <circle cx="22" cy="21" r="14" fill="#0F6B4A"/><circle cx="22" cy="21" r="4.500" fill="#FFFFFF"/><circle cx="-66" cy="47" r="4.500" fill="#FFFFFF"/><circle cx="-22" cy="47" r="4.500" fill="#FFFFFF"/><circle cx="66" cy="47" r="4.500" fill="#FFFFFF"/>
+      </g>
+      <g class="s s2">
+        <text x="-93" y="-112" font-size="17" font-weight="700" fill="#073042">AdPolicyGuard</text>
+        <rect x="-93" y="-96" width="186" height="72" rx="12" fill="#FFFFFF"/>
+        <rect x="-79" y="-80" width="120" height="9" rx="4.500" fill="#A9BFB7"/>
+        <rect x="-79" y="-63" width="152" height="9" rx="4.500" fill="#D5E3DE"/>
+        <rect x="-79" y="-46" width="96" height="9" rx="4.500" fill="#D5E3DE"/>
+        <rect x="-93" y="-14" width="186" height="32" rx="16" fill="#073042"/>
+        <text x="0" y="7" font-size="14" font-weight="600" text-anchor="middle" fill="#FFFFFF">Next</text>
+        <rect x="-91.500" y="22" width="183" height="42" rx="6" fill="#FFFFFF" stroke="#D93025" stroke-width="3"/>
+        <text x="-80" y="48" font-size="14" font-weight="700" fill="#073042">Ad</text>
+        <rect x="-16" y="31" width="98" height="24" rx="12" fill="#D93025"/>
+        <text x="33" y="47.500" font-size="13" font-weight="600" text-anchor="middle" fill="#FFFFFF">Too close</text>
+      </g>
+      <g class="s s3">
+        <text x="-93" y="-112" font-size="17" font-weight="700" fill="#073042">Android18ReadyCheck</text>
+        <rect x="-93" y="-96" width="186" height="36" rx="10" fill="#FFFFFF"/>
+        <circle cx="-73" cy="-78" r="9" fill="#1E8E4E"/>
+        <path d="M-77 -78l3 3.500 5.500-6.500" fill="none" stroke="#FFFFFF" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="-55" y="-73" font-size="14" fill="#073042">MessageQueue</text>
+        <rect x="-93" y="-54" width="186" height="36" rx="10" fill="#FFFFFF"/>
+        <circle cx="-73" cy="-36" r="9" fill="#D93025"/>
+        <path d="M-73 -40.5v5.500M-73 -31.4v.1" fill="none" stroke="#FFFFFF" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="-55" y="-31" font-size="14" fill="#073042">Camera1 in an SDK</text>
+        <rect x="-93" y="-12" width="186" height="36" rx="10" fill="#FFFFFF"/>
+        <circle cx="-73" cy="6" r="9" fill="#1E8E4E"/>
+        <path d="M-77 6l3 3.500 5.500-6.500" fill="none" stroke="#FFFFFF" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="-55" y="11" font-size="14" fill="#073042">URI grants</text>
+        <rect x="-93" y="30" width="186" height="36" rx="10" fill="#FFFFFF"/>
+        <circle cx="-73" cy="48" r="9" fill="#1E8E4E"/>
+        <path d="M-77 48l3 3.500 5.500-6.500" fill="none" stroke="#FFFFFF" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="-55" y="53" font-size="14" fill="#073042">WebView content</text>
+      </g>
+      <rect x="-93" y="80" width="186" height="54" rx="27" fill="#073042"/>
+      <rect class="tab" x="-80" y="87" width="40" height="40" rx="20" fill="#3DDC84"/>
+      <g fill="none" stroke="#FFFFFF" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-70 101h20v12h-20zM-65.500 118.500h11"/>
+        <path d="M0 97l9 3.500v6c0 6-4 9.500-9 11.500-5-2-9-5.500-9-11.500v-6z"/>
+        <path d="M51 107.500l6 6 12-13"/>
+      </g>
+    </g>
+    <text x="54" y="146" font-size="64" font-weight="700" letter-spacing="-2" fill="#FFFFFF">Muhammad Islam</text>
+    <text x="57" y="196" font-size="32" font-weight="600" fill="#3DDC84">Senior Android Engineer</text>
+    <text x="57" y="252" font-size="23" fill="#D3E3E9">I build apps and open-source tools</text>
+    <text x="57" y="284" font-size="23" fill="#D3E3E9">that stay fast on low-end phones.</text>
+  </g>
+</svg>

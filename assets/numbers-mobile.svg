@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="600" height="430" role="img" aria-labelledby="t">
+  <title id="t">Key numbers from my open-source projects</title>
+  <style>text{font-family:'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}</style>
+  <rect width="600" height="430" rx="22" fill="#073042"/>
+  <text x="30" y="56" font-size="20" font-weight="600" fill="#8FB4C2">MorphBar</text>
+  <text x="30" y="116.48" font-size="54" font-weight="700" letter-spacing="-1" fill="#3DDC84">587 → 71</text>
+  <text x="30" y="155.85500000000002" font-size="22.5" fill="#FFFFFF">composables run per tab</text>
+  <text x="30" y="185.10500000000002" font-size="22.5" fill="#FFFFFF">switch on a low-end phone</text>
+  <text x="322" y="56" font-size="20" font-weight="600" fill="#8FB4C2">MorphBar</text>
+  <text x="322" y="116.48" font-size="54" font-weight="700" letter-spacing="-1" fill="#3DDC84">64</text>
+  <text x="322" y="155.85500000000002" font-size="22.5" fill="#FFFFFF">bottom bar styles from</text>
+  <text x="322" y="185.10500000000002" font-size="22.5" fill="#FFFFFF">three swappable parts</text>
+  <rect x="305.5" y="36" width="1.5" height="152.48000000000002" fill="#1D5A70"/>
+  <text x="30" y="256" font-size="20" font-weight="600" fill="#8FB4C2">AdPolicyGuard</text>
+  <text x="30" y="316.48" font-size="54" font-weight="700" letter-spacing="-1" fill="#3DDC84">23</text>
+  <text x="30" y="355.855" font-size="22.5" fill="#FFFFFF">AdMob policy, mediation</text>
+  <text x="30" y="385.105" font-size="22.5" fill="#FFFFFF">and performance checks</text>
+  <text x="322" y="256" font-size="20" font-weight="600" fill="#8FB4C2">Android18ReadyCheck</text>
+  <text x="322" y="316.48" font-size="54" font-weight="700" letter-spacing="-1" fill="#3DDC84">5</text>
+  <text x="322" y="355.855" font-size="22.5" fill="#FFFFFF">Android 18 breaks found,</text>
+  <text x="322" y="385.105" font-size="22.5" fill="#FFFFFF">even inside your SDKs</text>
+  <rect x="305.5" y="236" width="1.5" height="152.48000000000002" fill="#1D5A70"/>
+</svg>
