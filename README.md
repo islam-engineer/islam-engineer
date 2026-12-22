@@ -25,7 +25,7 @@ I'm a Senior Android Engineer from Faisalabad, Pakistan. I build native Android 
 
 ## Open source
 
-<a href="https://github.com/islam-engineer/MorphBar"><img align="right" hspace="12" vspace="8" width="24%" src="https://raw.githubusercontent.com/islam-engineer/MorphBar/main/docs/images/demo.gif" alt="MorphBar demo: the bottom bar morphing between styles" /></a>
+<a href="https://github.com/islam-engineer/MorphBar"><img align="right" vspace="8" width="24%" src="https://raw.githubusercontent.com/islam-engineer/MorphBar/main/docs/images/demo.gif" alt="MorphBar demo: the bottom bar morphing between styles" /></a>
 
 ### [MorphBar](https://github.com/islam-engineer/MorphBar)
 
@@ -35,16 +35,14 @@ I'm a Senior Android Engineer from Faisalabad, Pakistan. I build native Android 
 Animations run in the draw phase, so on a low-end phone a tab switch recomposes the bar in **1 frame**
 ([see the benchmark](https://github.com/islam-engineer/MorphBar/blob/main/docs/performance.md)).
 
-```kotlin
-implementation("com.github.islam-engineer.MorphBar:morphbar-presets:0.2.2")
-```
+`implementation("com.github.islam-engineer.MorphBar:morphbar-presets:0.2.2")`
 
 [![MorphBar stars](https://img.shields.io/github/stars/islam-engineer/MorphBar?style=flat-square&logo=github&label=stars&labelColor=073042&color=3DDC84)](https://github.com/islam-engineer/MorphBar/stargazers)
 [![MorphBar version on JitPack](https://img.shields.io/jitpack/version/com.github.islam-engineer/MorphBar?style=flat-square&label=JitPack&labelColor=073042&color=3DDC84)](https://jitpack.io/#islam-engineer/MorphBar)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-073042?style=flat-square&logo=jetpackcompose&logoColor=4285F4)
 <br clear="both" />
 
-<a href="https://github.com/islam-engineer/AdPolicyGuard"><img align="right" hspace="12" vspace="8" width="20%" src="https://raw.githubusercontent.com/islam-engineer/AdPolicyGuard/main/docs/images/demo.gif" alt="AdPolicyGuard demo: a banner under a button turns the badge red, and the report shows how to fix it" /></a>
+<a href="https://github.com/islam-engineer/AdPolicyGuard"><img align="right" vspace="8" width="20%" src="https://raw.githubusercontent.com/islam-engineer/AdPolicyGuard/main/docs/images/demo.gif" alt="AdPolicyGuard demo: a banner under a button turns the badge red, and the report shows how to fix it" /></a>
 
 ### [AdPolicyGuard](https://github.com/islam-engineer/AdPolicyGuard)
 
@@ -54,16 +52,14 @@ A debug-only library that finds risky ad placements, ad request and mediation pr
 an annotated screenshot and a fix for every rule, plus a 0–100 risk score and an HTML report. Works with Views, Compose
 and the GMA Next-Gen SDK.
 
-```kotlin
-debugImplementation("com.github.islam-engineer.AdPolicyGuard:guard:0.2.0")
-```
+`debugImplementation("com.github.islam-engineer.AdPolicyGuard:guard:0.2.0")`
 
 [![AdPolicyGuard stars](https://img.shields.io/github/stars/islam-engineer/AdPolicyGuard?style=flat-square&logo=github&label=stars&labelColor=073042&color=3DDC84)](https://github.com/islam-engineer/AdPolicyGuard/stargazers)
 [![AdPolicyGuard version on JitPack](https://img.shields.io/jitpack/version/com.github.islam-engineer/AdPolicyGuard?style=flat-square&label=JitPack&labelColor=073042&color=3DDC84)](https://jitpack.io/#islam-engineer/AdPolicyGuard)
 ![AdMob](https://img.shields.io/badge/AdMob-073042?style=flat-square&logo=googleadmob&logoColor=EA4335)
 <br clear="both" />
 
-<a href="https://github.com/islam-engineer/Android18ReadyCheck"><img align="right" hspace="12" vspace="8" width="34%" src="https://raw.githubusercontent.com/islam-engineer/Android18ReadyCheck/main/docs/images/terminal.png" alt="Android18ReadyCheck terminal output: each problem with its library, class, line and fix" /></a>
+<a href="https://github.com/islam-engineer/Android18ReadyCheck"><img align="right" vspace="8" width="34%" src="https://raw.githubusercontent.com/islam-engineer/Android18ReadyCheck/main/docs/images/terminal.png" alt="Android18ReadyCheck terminal output: each problem with its library, class, line and fix" /></a>
 
 ### [Android18ReadyCheck](https://github.com/islam-engineer/Android18ReadyCheck)
 
@@ -72,9 +68,7 @@ debugImplementation("com.github.islam-engineer.AdPolicyGuard:guard:0.2.0")
 A Gradle plugin that reads the compiled classes of your release build and tells you which library has the problem, where
 it is and how to fix it ([setup guide](https://github.com/islam-engineer/Android18ReadyCheck#install)).
 
-```kotlin
-id("io.github.islam-engineer.android18check") version "0.2.0"
-```
+`id("io.github.islam-engineer.android18check") version "0.2.0"`
 
 [![Android18ReadyCheck stars](https://img.shields.io/github/stars/islam-engineer/Android18ReadyCheck?style=flat-square&logo=github&label=stars&labelColor=073042&color=3DDC84)](https://github.com/islam-engineer/Android18ReadyCheck/stargazers)
 [![Android18ReadyCheck version on JitPack](https://img.shields.io/jitpack/version/com.github.islam-engineer/Android18ReadyCheck?style=flat-square&label=JitPack&labelColor=073042&color=3DDC84)](https://jitpack.io/#islam-engineer/Android18ReadyCheck)
