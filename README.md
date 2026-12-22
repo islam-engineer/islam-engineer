@@ -151,11 +151,11 @@ Each project is quick to add and documents its limits openly.
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg" />
-  <img src="profile-summary-card-output/github/0-profile-details.svg" width="66%" alt="Contributions over the last year" />
+  <img src="profile-summary-card-output/github/0-profile-details.svg" width="556" alt="Contributions over the last year" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-  <img src="profile-summary-card-output/github/2-most-commit-language.svg" width="32%" alt="Top languages by commit" />
+  <img src="profile-summary-card-output/github/2-most-commit-language.svg" width="270" alt="Top languages by commit" />
 </picture>
 </p>
 
